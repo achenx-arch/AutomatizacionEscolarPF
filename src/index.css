@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #1e3a8a;
+  --color-brand-orange: #f97316;
+  --color-brand-light: #f1f5f9;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-light text-slate-800 antialiased;
+  }
+}
+
+/* Custom table styling for the statistical report */
+.table-stat {
+  @apply w-full border-collapse text-xs;
+}
+
+.table-stat th, .table-stat td {
+  @apply border border-slate-300 p-1 text-center;
+}
+
+.table-stat thead th {
+  @apply bg-brand-blue text-white font-bold py-2;
+}
+
+.bg-center-a { @apply bg-blue-50; }
+.bg-center-b { @apply bg-amber-50; }
+.bg-group-header { @apply bg-slate-50 font-bold text-brand-blue text-left pl-4 py-1; }
